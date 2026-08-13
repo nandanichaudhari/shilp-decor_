@@ -1,0 +1,6 @@
+{
+  "name": "Shilp Decor",
+  "description": "Premium luxury home decor showroom & curated collection for Shilp Decor, Indore",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
